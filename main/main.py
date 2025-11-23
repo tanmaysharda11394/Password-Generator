@@ -1,6 +1,5 @@
 import random
 import string
-import sys
 
 def generate_secure_password():
     """

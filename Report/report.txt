@@ -1,0 +1,59 @@
+==============================================
+PROJECT REPORT: COMMAND LINE PASSWORD GENERATOR
+
+PROJECT DETAILS
+
+Project Name: Command Line Based Password Generator
+Author: Mr. Tanmay Sharda
+Date: 23/11/2025
+Course: Introduction to Problem Solving and Programming (CSE1021)
+Faculty: Dr. Sandip Mal
+
+
+1. Project Purpose
+
+The primary goal of this project is to create a simple, effective, and secure utility for generating strong, random passwords directly from the command line interface (CLI). This application helps users enhance their digital security by creating complex passwords that meet modern complexity standards.
+
+2. Application Overview
+
+The application is entirely contained within a single Python script, "password_generator.py," and requires no external libraries beyond Python's standard distribution.
+
+Key Features:
+
+Customizable Length: The user is prompted to define a password length between 4 and 32 characters.
+
+Character Set Selection: Users choose which character types to include: Uppercase letters (A-Z), Lowercase letters (a-z), Numbers (0-9), and Symbols.
+
+Enforced Complexity: The generator ensures that if a character type is selected, at least one character from that set is guaranteed to be in the final password.
+
+Strong Randomization: The password uses cryptographically secure randomization (via Python's 'random' module) and a shuffling algorithm to ensure high entropy and unpredictability.
+
+3. Technical Implementation Details
+
+File: main.py
+
+Core Logic:
+
+User Prompts: Standard Python 'input()' is used to gather required parameters (length and character set boolean choices).
+
+Character Pool Construction: The script conditionally builds a combined pool ('available_chars') based on the user's "y/n" choices.
+
+Guaranteed Inclusion: A list of "required" characters is assembled first (one random character from each chosen set).
+
+Completion and Shuffle: The remaining characters needed for the target length are added randomly from the combined pool. Finally, 'random.shuffle()' is used to mix the required and random characters throughout the password, maximizing security.
+
+Output: The final password string is printed to the console.
+
+4. Usage Instructions
+
+To run the application:
+
+Ensure you have Python installed (3.14.0).
+
+Save the code as 'main.py'.
+
+Open your terminal or command prompt and navigate to the file location.
+
+Execute the script using: 'python main.py'
+
+Follow the on-screen prompts for length and character sets.
